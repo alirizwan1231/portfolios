@@ -5,7 +5,7 @@ import {
   Globe, ShoppingBag, PenTool, Gauge, Search, LayoutTemplate, Code2,
   Blocks, Sparkles, GraduationCap, Calculator, Percent, Landmark, Shirt, Star,
   Command, Copy, Check, CornerDownLeft, Rocket,
-  Dumbbell, Car, HardHat, Building2, Lightbulb, Palette, type LucideIcon,
+  Dumbbell, Car, HardHat, Building2, Lightbulb, Palette, Route, type LucideIcon,
 } from 'lucide-react';
 import { profileImage } from './profile-image';
 import { projectShots } from './project-shots';
@@ -313,6 +313,24 @@ const projects: Project[] = [
     desc: 'An AI-style startup idea validator — a five-step onboarding turns a rough concept into a scored validation report with market, competition and next steps.',
     stack: ['Next.js', 'AI Concept', 'Dashboards'], link: 'https://ideapilot-two.vercel.app',
     cover: 'from-[#170B26] via-[#2E1063] to-[#A855F7]', icon: Lightbulb, shot: projectShots.ideapilot,
+  },
+  {
+    name: 'PRISM', tag: 'Brand Studio · Live Theming',
+    desc: 'A brand and web studio site built on one idea — colour is a system. The whole interface re-themes live from 20 palettes; pick one and every section repaints itself.',
+    stack: ['Next.js', 'React', 'Tailwind'], link: 'https://prism-psi-sage.vercel.app',
+    cover: 'from-[#0A0F05] via-[#1C2A0A] to-[#B8F135]', icon: Palette, shot: projectShots.prism,
+  },
+  {
+    name: 'NOIRÉ', tag: 'Luxury Fragrance · 3D',
+    desc: 'A luxury fragrance storefront centred on a real-time 3D glass perfume bottle — drag to rotate it, lift the cap, switch scents and browse the collection.',
+    stack: ['Next.js', 'Three.js', 'Tailwind'], link: 'https://noir-parfum-theta.vercel.app',
+    cover: 'from-[#0D0B08] via-[#2A2118] to-[#C8A04E]', icon: Sparkles, shot: projectShots.noire,
+  },
+  {
+    name: 'My Journey', tag: 'Interactive Timeline · Scroll Experience',
+    desc: 'My story as a scroll-travel experience — a river of light winds through seven chapters, from education and the first WordPress build to full-stack products and what\u2019s next. Scroll, and you travel.',
+    stack: ['Next.js', 'GSAP', 'Lenis'], link: 'https://journey-timeline.vercel.app',
+    cover: 'from-[#070D04] via-[#1C2E08] to-[#B8F135]', icon: Route,
   },
   {
     name: 'University Manager', tag: 'Web App · SaaS',
