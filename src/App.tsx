@@ -309,12 +309,6 @@ const projects: Project[] = [
     cover: 'from-[#101820] via-[#1E2E3D] to-[#C9A86A]', icon: Building2, shot: projectShots.propsuite,
   },
   {
-    name: 'IdeaPilot', tag: 'AI SaaS · Validation',
-    desc: 'An AI-style startup idea validator — a five-step onboarding turns a rough concept into a scored validation report with market, competition and next steps.',
-    stack: ['Next.js', 'AI Concept', 'Dashboards'], link: 'https://ideapilot-two.vercel.app',
-    cover: 'from-[#170B26] via-[#2E1063] to-[#A855F7]', icon: Lightbulb, shot: projectShots.ideapilot,
-  },
-  {
     name: 'PRISM', tag: 'Brand Studio · Live Theming',
     desc: 'A brand and web studio site built on one idea — colour is a system. The whole interface re-themes live from 20 palettes; pick one and every section repaints itself.',
     stack: ['Next.js', 'React', 'Tailwind'], link: 'https://prism-psi-sage.vercel.app',
@@ -366,37 +360,37 @@ const projects: Project[] = [
     name: 'University Manager', tag: 'Web App · SaaS',
     desc: 'A student management PWA for university classes — group roles, class packs, schedules and shared resources, all in one place.',
     stack: ['Next.js', 'Supabase', 'Cloudflare R2'], link: 'https://ptutsms.vercel.app',
-    cover: 'from-[#1D2B0E] via-[#2E4A12] to-[#B8F135]', icon: GraduationCap,
+    cover: 'from-[#1D2B0E] via-[#2E4A12] to-[#B8F135]', icon: GraduationCap, shot: projectShots.unimanager,
   },
   {
     name: 'FlockCalc', tag: 'Tool Website',
     desc: '14 calculators and 26 guides for backyard flock owners — coop size, feed cost and egg production, built to rank and to help.',
     stack: ['Next.js', 'TypeScript'], link: 'https://flockcalc.site',
-    cover: 'from-[#0E2418] via-[#14532D] to-[#4ADE80]', icon: Calculator,
+    cover: 'from-[#0E2418] via-[#14532D] to-[#4ADE80]', icon: Calculator, shot: projectShots.flockcalc,
   },
   {
     name: 'AP Score Calculator', tag: 'Tool Website',
     desc: 'Score calculators and study guides for AP exams, under the AP Prep Hub brand.',
     stack: ['Next.js', 'SEO'], link: 'https://apscorecalculator.org',
-    cover: 'from-[#241A08] via-[#57400D] to-[#F5C135]', icon: Percent,
+    cover: 'from-[#241A08] via-[#57400D] to-[#F5C135]', icon: Percent, shot: projectShots.apscore,
   },
   {
     name: 'GPGC University Website', tag: 'Institution · Portals',
     desc: 'Official college website with an admin panel and staff portals for the Principal, Clerk and Teachers.',
     stack: ['Next.js', 'Supabase', 'R2'], link: 'https://gpgcbwn.vercel.app',
-    cover: 'from-[#0B1E2B] via-[#14405E] to-[#38BDF8]', icon: Landmark,
+    cover: 'from-[#0B1E2B] via-[#14405E] to-[#38BDF8]', icon: Landmark, shot: projectShots.gpgc,
   },
   {
     name: 'Elite Stitch', tag: 'Redesign · Tailoring',
     desc: 'A premium redesign for a men\u2019s tailoring studio in Bahria Town, Lahore — suits, sherwani and waistcoats, presented like a fashion house.',
     stack: ['React', 'Tailwind'], link: '',
-    cover: 'from-[#221610] via-[#4A2C17] to-[#D9A05B]', icon: Shirt,
+    cover: 'from-[#221610] via-[#4A2C17] to-[#D9A05B]', icon: Shirt, shot: projectShots.elitestitch,
   },
   {
     name: 'Google Review Request', tag: 'WordPress Plugin',
     desc: 'A free plugin I built: review short-link with click counting, a QR code, and automatic review-request emails after WooCommerce orders.',
     stack: ['WordPress', 'PHP', 'WooCommerce'], link: '',
-    cover: 'from-[#1E1030] via-[#3B1D63] to-[#A78BFA]', icon: Star,
+    cover: 'from-[#1E1030] via-[#3B1D63] to-[#A78BFA]', icon: Star, shot: projectShots.googlereview,
   },
 ];
 
