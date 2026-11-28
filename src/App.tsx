@@ -5,7 +5,7 @@ import {
   Globe, ShoppingBag, PenTool, Gauge, Search, LayoutTemplate, Code2,
   Blocks, Sparkles, GraduationCap, Calculator, Percent, Landmark, Shirt, Star,
   Command, Copy, Check, CornerDownLeft, Rocket,
-  Dumbbell, Car, HardHat, Building2, Lightbulb, Palette, Route, type LucideIcon,
+  Dumbbell, Car, HardHat, Building2, Lightbulb, Palette, Route, Truck, MailCheck, Store, ClipboardList, type LucideIcon,
 } from 'lucide-react';
 import { profileImage } from './profile-image';
 import { projectShots } from './project-shots';
@@ -330,7 +330,37 @@ const projects: Project[] = [
     name: 'My Journey', tag: 'Interactive Timeline · Scroll Experience',
     desc: 'My story as a scroll-travel experience — a river of light winds through seven chapters, from education and the first WordPress build to full-stack products and what\u2019s next. Scroll, and you travel.',
     stack: ['Next.js', 'GSAP', 'Lenis'], link: 'https://journey-timeline.vercel.app',
-    cover: 'from-[#070D04] via-[#1C2E08] to-[#B8F135]', icon: Route,
+    cover: 'from-[#070D04] via-[#1C2E08] to-[#B8F135]', icon: Route, shot: projectShots.journey,
+  },
+  {
+    name: 'Carrier Deck', tag: 'Dispatch SaaS · FMCSA Data',
+    desc: 'A live calling deck of 330,000+ authority-active US carriers — sequential MC order, phone auto-copy, smart filters, a US map on every card, one-click carrier profiles and MC certificates, synced daily from FMCSA data.',
+    stack: ['Next.js', 'Neon Postgres', 'FMCSA API'], link: 'https://carrier-deck.vercel.app',
+    cover: 'from-[#04140A] via-[#0B2E18] to-[#22C55E]', icon: Truck, shot: projectShots.carrierdeck,
+  },
+  {
+    name: 'QuoteRevive', tag: 'SaaS · Email Automation',
+    desc: 'Revives dead quotes for home-service contractors — imports unsold quotes and runs a friendly 4-touch email sequence that turns old estimates into booked jobs.',
+    stack: ['Next.js', 'Supabase', 'Gmail API'], link: 'https://quoterevive-cyan.vercel.app',
+    cover: 'from-[#0B1E3A] via-[#1D4ED8] to-[#7DD3FC]', icon: MailCheck, shot: projectShots.quoterevive,
+  },
+  {
+    name: 'RepoShowcase', tag: 'Dev Tool · GitHub',
+    desc: 'Paste any GitHub repo link and get a live showcase — it hunts down the deployed site, renders the README and stats, and boots the project in your browser when there is no deployment.',
+    stack: ['Next.js', 'GitHub API', 'TypeScript'], link: 'https://reposhowcase.vercel.app',
+    cover: 'from-[#0A0A0B] via-[#1A2A05] to-[#B8F135]', icon: Github, shot: projectShots.reposhowcase,
+  },
+  {
+    name: 'Apna Bazar', tag: 'Marketplace · Pakistan',
+    desc: 'A three-in-one marketplace for Pakistan — buy & sell, local services and digital gigs in one editorial, image-led experience.',
+    stack: ['Next.js', 'TypeScript', 'Tailwind'], link: 'https://apna-bazar-iota.vercel.app',
+    cover: 'from-[#150E2E] via-[#3B1D8F] to-[#8B5CF6]', icon: Store, shot: projectShots.apnabazar,
+  },
+  {
+    name: 'Load Option', tag: 'Dispatch Tool',
+    desc: 'A load-sheet generator for truck dispatchers — ZIP-based pickup areas, live road miles, rate math and a copy-ready dispatch ticket in seconds.',
+    stack: ['Next.js', 'OSRM', 'Tailwind'], link: 'https://load-option.vercel.app',
+    cover: 'from-[#1A0E04] via-[#7C2D12] to-[#F97316]', icon: ClipboardList, shot: projectShots.loadoption,
   },
   {
     name: 'University Manager', tag: 'Web App · SaaS',
