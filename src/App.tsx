@@ -303,10 +303,10 @@ const projects: Project[] = [
     cover: 'from-[#1A1408] via-[#3D2E0E] to-[#F5B135]', icon: HardHat, shot: projectShots.buildtrack,
   },
   {
-    name: 'PropSuite', tag: 'Real Estate · Dubai',
-    desc: 'A Dubai property portal with an agent CRM — listings, leads and viewings in one elegant workspace.',
-    stack: ['Next.js', 'CRM', 'Tailwind'], link: 'https://propsuite-beta.vercel.app',
-    cover: 'from-[#101820] via-[#1E2E3D] to-[#C9A86A]', icon: Building2, shot: projectShots.propsuite,
+    name: 'PropSuite Estates', tag: 'Real Estate · Dubai',
+    desc: 'A complete Dubai agency website — live property search with filters, property detail views, area guides, agents and viewing bookings.',
+    stack: ['Next.js', 'React', 'Tailwind'], link: 'https://dubai-estate-web.vercel.app',
+    cover: 'from-[#F5F0E6] via-[#D8C9A3] to-[#8A6D3B]', icon: Building2, shot: projectShots.propsuite,
   },
   {
     name: 'PRISM', tag: 'Brand Studio · Live Theming',
